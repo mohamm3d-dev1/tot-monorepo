@@ -1,0 +1,4 @@
+[6n[?9001h[?1004h[m]0;C:\Users\TOT\.bun\bin\bun.exe[?25h[35m[2m$[m [1m[2mtsc && bun run copy-css && bun run copy-assets
+[22m[35m[2m$[m [1m[2mcopyfiles -u 1 "src/**/*.css" dist
+[22m[35m[2m$[m [1m[2mcopyfiles -u 1 src/**/*.{svg,jpg,jpeg,png,gif,webp,ico} dist
+[22m[?9001l[?1004l

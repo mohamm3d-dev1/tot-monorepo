@@ -1,0 +1,529 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "@tot/core",
+      "dependencies": {
+        "@apollo/client": "^4.0.10",
+        "@t3-oss/env-nextjs": "^0.13.8",
+        "@types/lodash": "^4.17.21",
+        "axios": "^1.13.2",
+        "glob": "^13.0.0",
+        "moment": "^2.30.1",
+        "next": "16.0.8",
+        "next-auth": "^4.24.13",
+        "next-intl": "^4.5.8",
+        "next-safe-action": "^8.0.11",
+        "ts-morph": "^27.0.2",
+        "yup": "^1.7.1",
+        "zod": "^4.1.13",
+        "zod-form-data": "^3.0.1",
+      },
+      "devDependencies": {
+        "@types/node": "25.0.0",
+        "@types/react": "^19.2.7",
+        "eslint": "^9",
+        "eslint-config-prettier": "^10.1.8",
+        "prettier": "^3.7.4",
+        "typescript": "5.9.3",
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+      },
+    },
+  },
+  "packages": {
+    "@apollo/client": ["@apollo/client@4.0.10", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@apollo/client/-/client-4.0.10.tgz", { "dependencies": { "@graphql-typed-document-node/core": "^3.1.1", "@wry/caches": "^1.0.0", "@wry/equality": "^0.5.6", "@wry/trie": "^0.5.0", "graphql-tag": "^2.12.6", "optimism": "^0.18.0", "tslib": "^2.3.0" }, "peerDependencies": { "graphql": "^16.0.0", "graphql-ws": "^5.5.5 || ^6.0.3", "react": "^17.0.0 || ^18.0.0 || >=19.0.0-rc", "react-dom": "^17.0.0 || ^18.0.0 || >=19.0.0-rc", "rxjs": "^7.3.0", "subscriptions-transport-ws": "^0.9.0 || ^0.11.0" }, "optionalPeers": ["graphql-ws", "react", "react-dom", "subscriptions-transport-ws"] }, ""],
+
+    "@babel/runtime": ["@babel/runtime@7.28.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@babel/runtime/-/runtime-7.28.4.tgz", {}, ""],
+
+    "@emnapi/runtime": ["@emnapi/runtime@1.7.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@emnapi/runtime/-/runtime-1.7.1.tgz", { "dependencies": { "tslib": "^2.4.0" } }, ""],
+
+    "@eslint-community/eslint-utils": ["@eslint-community/eslint-utils@4.9.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint-community/eslint-utils/-/eslint-utils-4.9.0.tgz", { "dependencies": { "eslint-visitor-keys": "^3.4.3" }, "peerDependencies": { "eslint": "^6.0.0 || ^7.0.0 || >=8.0.0" } }, ""],
+
+    "@eslint-community/regexpp": ["@eslint-community/regexpp@4.12.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint-community/regexpp/-/regexpp-4.12.2.tgz", {}, ""],
+
+    "@eslint/config-array": ["@eslint/config-array@0.21.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/config-array/-/config-array-0.21.1.tgz", { "dependencies": { "@eslint/object-schema": "^2.1.7", "debug": "^4.3.1", "minimatch": "^3.1.2" } }, ""],
+
+    "@eslint/config-helpers": ["@eslint/config-helpers@0.4.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/config-helpers/-/config-helpers-0.4.2.tgz", { "dependencies": { "@eslint/core": "^0.17.0" } }, ""],
+
+    "@eslint/core": ["@eslint/core@0.17.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/core/-/core-0.17.0.tgz", { "dependencies": { "@types/json-schema": "^7.0.15" } }, ""],
+
+    "@eslint/eslintrc": ["@eslint/eslintrc@3.3.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/eslintrc/-/eslintrc-3.3.3.tgz", { "dependencies": { "ajv": "^6.12.4", "debug": "^4.3.2", "espree": "^10.0.1", "globals": "^14.0.0", "ignore": "^5.2.0", "import-fresh": "^3.2.1", "js-yaml": "^4.1.1", "minimatch": "^3.1.2", "strip-json-comments": "^3.1.1" } }, ""],
+
+    "@eslint/js": ["@eslint/js@9.39.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/js/-/js-9.39.1.tgz", {}, ""],
+
+    "@eslint/object-schema": ["@eslint/object-schema@2.1.7", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/object-schema/-/object-schema-2.1.7.tgz", {}, ""],
+
+    "@eslint/plugin-kit": ["@eslint/plugin-kit@0.4.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@eslint/plugin-kit/-/plugin-kit-0.4.1.tgz", { "dependencies": { "@eslint/core": "^0.17.0", "levn": "^0.4.1" } }, ""],
+
+    "@formatjs/ecma402-abstract": ["@formatjs/ecma402-abstract@2.3.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/ecma402-abstract/-/ecma402-abstract-2.3.6.tgz", { "dependencies": { "@formatjs/fast-memoize": "2.2.7", "@formatjs/intl-localematcher": "0.6.2", "decimal.js": "^10.4.3", "tslib": "^2.8.0" } }, ""],
+
+    "@formatjs/fast-memoize": ["@formatjs/fast-memoize@2.2.7", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/fast-memoize/-/fast-memoize-2.2.7.tgz", { "dependencies": { "tslib": "^2.8.0" } }, ""],
+
+    "@formatjs/icu-messageformat-parser": ["@formatjs/icu-messageformat-parser@2.11.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/icu-messageformat-parser/-/icu-messageformat-parser-2.11.4.tgz", { "dependencies": { "@formatjs/ecma402-abstract": "2.3.6", "@formatjs/icu-skeleton-parser": "1.8.16", "tslib": "^2.8.0" } }, ""],
+
+    "@formatjs/icu-skeleton-parser": ["@formatjs/icu-skeleton-parser@1.8.16", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/icu-skeleton-parser/-/icu-skeleton-parser-1.8.16.tgz", { "dependencies": { "@formatjs/ecma402-abstract": "2.3.6", "tslib": "^2.8.0" } }, ""],
+
+    "@formatjs/intl-localematcher": ["@formatjs/intl-localematcher@0.5.10", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/intl-localematcher/-/intl-localematcher-0.5.10.tgz", { "dependencies": { "tslib": "2" } }, ""],
+
+    "@graphql-typed-document-node/core": ["@graphql-typed-document-node/core@3.2.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@graphql-typed-document-node/core/-/core-3.2.0.tgz", { "peerDependencies": { "graphql": "^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0" } }, ""],
+
+    "@humanfs/core": ["@humanfs/core@0.19.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@humanfs/core/-/core-0.19.1.tgz", {}, ""],
+
+    "@humanfs/node": ["@humanfs/node@0.16.7", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@humanfs/node/-/node-0.16.7.tgz", { "dependencies": { "@humanfs/core": "^0.19.1", "@humanwhocodes/retry": "^0.4.0" } }, ""],
+
+    "@humanwhocodes/module-importer": ["@humanwhocodes/module-importer@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz", {}, ""],
+
+    "@humanwhocodes/retry": ["@humanwhocodes/retry@0.4.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@humanwhocodes/retry/-/retry-0.4.3.tgz", {}, ""],
+
+    "@img/colour": ["@img/colour@1.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/colour/-/colour-1.0.0.tgz", {}, ""],
+
+    "@img/sharp-darwin-arm64": ["@img/sharp-darwin-arm64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-darwin-arm64/-/sharp-darwin-arm64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-darwin-arm64": "1.2.4" }, "os": "darwin", "cpu": "arm64" }, ""],
+
+    "@img/sharp-darwin-x64": ["@img/sharp-darwin-x64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-darwin-x64/-/sharp-darwin-x64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-darwin-x64": "1.2.4" }, "os": "darwin", "cpu": "x64" }, ""],
+
+    "@img/sharp-libvips-darwin-arm64": ["@img/sharp-libvips-darwin-arm64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-darwin-arm64/-/sharp-libvips-darwin-arm64-1.2.4.tgz", { "os": "darwin", "cpu": "arm64" }, ""],
+
+    "@img/sharp-libvips-darwin-x64": ["@img/sharp-libvips-darwin-x64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-darwin-x64/-/sharp-libvips-darwin-x64-1.2.4.tgz", { "os": "darwin", "cpu": "x64" }, ""],
+
+    "@img/sharp-libvips-linux-arm": ["@img/sharp-libvips-linux-arm@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-arm/-/sharp-libvips-linux-arm-1.2.4.tgz", { "os": "linux", "cpu": "arm" }, ""],
+
+    "@img/sharp-libvips-linux-arm64": ["@img/sharp-libvips-linux-arm64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.2.4.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@img/sharp-libvips-linux-ppc64": ["@img/sharp-libvips-linux-ppc64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-ppc64/-/sharp-libvips-linux-ppc64-1.2.4.tgz", { "os": "linux", "cpu": "ppc64" }, ""],
+
+    "@img/sharp-libvips-linux-riscv64": ["@img/sharp-libvips-linux-riscv64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-riscv64/-/sharp-libvips-linux-riscv64-1.2.4.tgz", { "os": "linux", "cpu": "none" }, ""],
+
+    "@img/sharp-libvips-linux-s390x": ["@img/sharp-libvips-linux-s390x@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-s390x/-/sharp-libvips-linux-s390x-1.2.4.tgz", { "os": "linux", "cpu": "s390x" }, ""],
+
+    "@img/sharp-libvips-linux-x64": ["@img/sharp-libvips-linux-x64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.2.4.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@img/sharp-libvips-linuxmusl-arm64": ["@img/sharp-libvips-linuxmusl-arm64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linuxmusl-arm64/-/sharp-libvips-linuxmusl-arm64-1.2.4.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@img/sharp-libvips-linuxmusl-x64": ["@img/sharp-libvips-linuxmusl-x64@1.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-libvips-linuxmusl-x64/-/sharp-libvips-linuxmusl-x64-1.2.4.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@img/sharp-linux-arm": ["@img/sharp-linux-arm@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-arm/-/sharp-linux-arm-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-arm": "1.2.4" }, "os": "linux", "cpu": "arm" }, ""],
+
+    "@img/sharp-linux-arm64": ["@img/sharp-linux-arm64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-arm64/-/sharp-linux-arm64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-arm64": "1.2.4" }, "os": "linux", "cpu": "arm64" }, ""],
+
+    "@img/sharp-linux-ppc64": ["@img/sharp-linux-ppc64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-ppc64/-/sharp-linux-ppc64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-ppc64": "1.2.4" }, "os": "linux", "cpu": "ppc64" }, ""],
+
+    "@img/sharp-linux-riscv64": ["@img/sharp-linux-riscv64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-riscv64/-/sharp-linux-riscv64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-riscv64": "1.2.4" }, "os": "linux", "cpu": "none" }, ""],
+
+    "@img/sharp-linux-s390x": ["@img/sharp-linux-s390x@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-s390x/-/sharp-linux-s390x-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-s390x": "1.2.4" }, "os": "linux", "cpu": "s390x" }, ""],
+
+    "@img/sharp-linux-x64": ["@img/sharp-linux-x64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linux-x64/-/sharp-linux-x64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linux-x64": "1.2.4" }, "os": "linux", "cpu": "x64" }, ""],
+
+    "@img/sharp-linuxmusl-arm64": ["@img/sharp-linuxmusl-arm64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linuxmusl-arm64/-/sharp-linuxmusl-arm64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linuxmusl-arm64": "1.2.4" }, "os": "linux", "cpu": "arm64" }, ""],
+
+    "@img/sharp-linuxmusl-x64": ["@img/sharp-linuxmusl-x64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-linuxmusl-x64/-/sharp-linuxmusl-x64-0.34.5.tgz", { "optionalDependencies": { "@img/sharp-libvips-linuxmusl-x64": "1.2.4" }, "os": "linux", "cpu": "x64" }, ""],
+
+    "@img/sharp-wasm32": ["@img/sharp-wasm32@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-wasm32/-/sharp-wasm32-0.34.5.tgz", { "dependencies": { "@emnapi/runtime": "^1.7.0" }, "cpu": "none" }, ""],
+
+    "@img/sharp-win32-arm64": ["@img/sharp-win32-arm64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-win32-arm64/-/sharp-win32-arm64-0.34.5.tgz", { "os": "win32", "cpu": "arm64" }, ""],
+
+    "@img/sharp-win32-ia32": ["@img/sharp-win32-ia32@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-win32-ia32/-/sharp-win32-ia32-0.34.5.tgz", { "os": "win32", "cpu": "ia32" }, ""],
+
+    "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz", { "os": "win32", "cpu": "x64" }, ""],
+
+    "@isaacs/balanced-match": ["@isaacs/balanced-match@4.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@isaacs/balanced-match/-/balanced-match-4.0.1.tgz", {}, ""],
+
+    "@isaacs/brace-expansion": ["@isaacs/brace-expansion@5.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@isaacs/brace-expansion/-/brace-expansion-5.0.0.tgz", { "dependencies": { "@isaacs/balanced-match": "^4.0.1" } }, ""],
+
+    "@next/env": ["@next/env@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/env/-/env-16.0.8.tgz", {}, ""],
+
+    "@next/swc-darwin-arm64": ["@next/swc-darwin-arm64@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.0.8.tgz", { "os": "darwin", "cpu": "arm64" }, ""],
+
+    "@next/swc-darwin-x64": ["@next/swc-darwin-x64@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-darwin-x64/-/swc-darwin-x64-16.0.8.tgz", { "os": "darwin", "cpu": "x64" }, ""],
+
+    "@next/swc-linux-arm64-gnu": ["@next/swc-linux-arm64-gnu@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.0.8.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@next/swc-linux-arm64-musl": ["@next/swc-linux-arm64-musl@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.0.8.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@next/swc-linux-x64-gnu": ["@next/swc-linux-x64-gnu@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.0.8.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@next/swc-linux-x64-musl": ["@next/swc-linux-x64-musl@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.0.8.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@next/swc-win32-arm64-msvc": ["@next/swc-win32-arm64-msvc@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.0.8.tgz", { "os": "win32", "cpu": "arm64" }, ""],
+
+    "@next/swc-win32-x64-msvc": ["@next/swc-win32-x64-msvc@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.0.8.tgz", { "os": "win32", "cpu": "x64" }, ""],
+
+    "@panva/hkdf": ["@panva/hkdf@1.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@panva/hkdf/-/hkdf-1.2.1.tgz", {}, ""],
+
+    "@rvf/set-get": ["@rvf/set-get@7.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@rvf/set-get/-/set-get-7.0.1.tgz", {}, ""],
+
+    "@schummar/icu-type-parser": ["@schummar/icu-type-parser@1.21.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@schummar/icu-type-parser/-/icu-type-parser-1.21.5.tgz", {}, ""],
+
+    "@swc/core": ["@swc/core@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core/-/core-1.15.3.tgz", { "dependencies": { "@swc/counter": "^0.1.3", "@swc/types": "^0.1.25" }, "optionalDependencies": { "@swc/core-darwin-arm64": "1.15.3", "@swc/core-darwin-x64": "1.15.3", "@swc/core-linux-arm-gnueabihf": "1.15.3", "@swc/core-linux-arm64-gnu": "1.15.3", "@swc/core-linux-arm64-musl": "1.15.3", "@swc/core-linux-x64-gnu": "1.15.3", "@swc/core-linux-x64-musl": "1.15.3", "@swc/core-win32-arm64-msvc": "1.15.3", "@swc/core-win32-ia32-msvc": "1.15.3", "@swc/core-win32-x64-msvc": "1.15.3" }, "peerDependencies": { "@swc/helpers": ">=0.5.17" }, "optionalPeers": ["@swc/helpers"] }, ""],
+
+    "@swc/core-darwin-arm64": ["@swc/core-darwin-arm64@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-darwin-arm64/-/core-darwin-arm64-1.15.3.tgz", { "os": "darwin", "cpu": "arm64" }, ""],
+
+    "@swc/core-darwin-x64": ["@swc/core-darwin-x64@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-darwin-x64/-/core-darwin-x64-1.15.3.tgz", { "os": "darwin", "cpu": "x64" }, ""],
+
+    "@swc/core-linux-arm-gnueabihf": ["@swc/core-linux-arm-gnueabihf@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-linux-arm-gnueabihf/-/core-linux-arm-gnueabihf-1.15.3.tgz", { "os": "linux", "cpu": "arm" }, ""],
+
+    "@swc/core-linux-arm64-gnu": ["@swc/core-linux-arm64-gnu@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-linux-arm64-gnu/-/core-linux-arm64-gnu-1.15.3.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@swc/core-linux-arm64-musl": ["@swc/core-linux-arm64-musl@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-linux-arm64-musl/-/core-linux-arm64-musl-1.15.3.tgz", { "os": "linux", "cpu": "arm64" }, ""],
+
+    "@swc/core-linux-x64-gnu": ["@swc/core-linux-x64-gnu@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-linux-x64-gnu/-/core-linux-x64-gnu-1.15.3.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@swc/core-linux-x64-musl": ["@swc/core-linux-x64-musl@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-linux-x64-musl/-/core-linux-x64-musl-1.15.3.tgz", { "os": "linux", "cpu": "x64" }, ""],
+
+    "@swc/core-win32-arm64-msvc": ["@swc/core-win32-arm64-msvc@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-win32-arm64-msvc/-/core-win32-arm64-msvc-1.15.3.tgz", { "os": "win32", "cpu": "arm64" }, ""],
+
+    "@swc/core-win32-ia32-msvc": ["@swc/core-win32-ia32-msvc@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-win32-ia32-msvc/-/core-win32-ia32-msvc-1.15.3.tgz", { "os": "win32", "cpu": "ia32" }, ""],
+
+    "@swc/core-win32-x64-msvc": ["@swc/core-win32-x64-msvc@1.15.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/core-win32-x64-msvc/-/core-win32-x64-msvc-1.15.3.tgz", { "os": "win32", "cpu": "x64" }, ""],
+
+    "@swc/counter": ["@swc/counter@0.1.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/counter/-/counter-0.1.3.tgz", {}, ""],
+
+    "@swc/helpers": ["@swc/helpers@0.5.15", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/helpers/-/helpers-0.5.15.tgz", { "dependencies": { "tslib": "^2.8.0" } }, ""],
+
+    "@swc/types": ["@swc/types@0.1.25", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@swc/types/-/types-0.1.25.tgz", { "dependencies": { "@swc/counter": "^0.1.3" } }, ""],
+
+    "@t3-oss/env-core": ["@t3-oss/env-core@0.13.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@t3-oss/env-core/-/env-core-0.13.8.tgz", { "peerDependencies": { "arktype": "^2.1.0", "typescript": ">=5.0.0", "valibot": "^1.0.0-beta.7 || ^1.0.0", "zod": "^3.24.0 || ^4.0.0-beta.0" }, "optionalPeers": ["arktype", "typescript", "valibot", "zod"] }, ""],
+
+    "@t3-oss/env-nextjs": ["@t3-oss/env-nextjs@0.13.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@t3-oss/env-nextjs/-/env-nextjs-0.13.8.tgz", { "dependencies": { "@t3-oss/env-core": "0.13.8" }, "peerDependencies": { "arktype": "^2.1.0", "typescript": ">=5.0.0", "valibot": "^1.0.0-beta.7 || ^1.0.0", "zod": "^3.24.0 || ^4.0.0-beta.0" }, "optionalPeers": ["arktype", "typescript", "valibot", "zod"] }, ""],
+
+    "@ts-morph/common": ["@ts-morph/common@0.28.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@ts-morph/common/-/common-0.28.1.tgz", { "dependencies": { "minimatch": "^10.0.1", "path-browserify": "^1.0.1", "tinyglobby": "^0.2.14" } }, ""],
+
+    "@types/estree": ["@types/estree@1.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@types/estree/-/estree-1.0.8.tgz", {}, ""],
+
+    "@types/json-schema": ["@types/json-schema@7.0.15", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@types/json-schema/-/json-schema-7.0.15.tgz", {}, ""],
+
+    "@types/lodash": ["@types/lodash@4.17.21", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@types/lodash/-/lodash-4.17.21.tgz", {}, ""],
+
+    "@types/node": ["@types/node@25.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@types/node/-/node-25.0.0.tgz", { "dependencies": { "undici-types": "~7.16.0" } }, "sha1-wOACLDx7QWNcSTIuazoCef/6fWI="],
+
+    "@types/react": ["@types/react@19.2.7", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@types/react/-/react-19.2.7.tgz", { "dependencies": { "csstype": "^3.2.2" } }, ""],
+
+    "@wry/caches": ["@wry/caches@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@wry/caches/-/caches-1.0.1.tgz", { "dependencies": { "tslib": "^2.3.0" } }, ""],
+
+    "@wry/context": ["@wry/context@0.7.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@wry/context/-/context-0.7.4.tgz", { "dependencies": { "tslib": "^2.3.0" } }, ""],
+
+    "@wry/equality": ["@wry/equality@0.5.7", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@wry/equality/-/equality-0.5.7.tgz", { "dependencies": { "tslib": "^2.3.0" } }, ""],
+
+    "@wry/trie": ["@wry/trie@0.5.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@wry/trie/-/trie-0.5.0.tgz", { "dependencies": { "tslib": "^2.3.0" } }, ""],
+
+    "acorn": ["acorn@8.15.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/acorn/-/acorn-8.15.0.tgz", { "bin": { "acorn": "bin/acorn" } }, ""],
+
+    "acorn-jsx": ["acorn-jsx@5.3.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/acorn-jsx/-/acorn-jsx-5.3.2.tgz", { "peerDependencies": { "acorn": "^6.0.0 || ^7.0.0 || ^8.0.0" } }, ""],
+
+    "ajv": ["ajv@6.12.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/ajv/-/ajv-6.12.6.tgz", { "dependencies": { "fast-deep-equal": "^3.1.1", "fast-json-stable-stringify": "^2.0.0", "json-schema-traverse": "^0.4.1", "uri-js": "^4.2.2" } }, ""],
+
+    "ansi-styles": ["ansi-styles@4.3.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/ansi-styles/-/ansi-styles-4.3.0.tgz", { "dependencies": { "color-convert": "^2.0.1" } }, ""],
+
+    "argparse": ["argparse@2.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/argparse/-/argparse-2.0.1.tgz", {}, ""],
+
+    "asynckit": ["asynckit@0.4.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/asynckit/-/asynckit-0.4.0.tgz", {}, ""],
+
+    "axios": ["axios@1.13.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/axios/-/axios-1.13.2.tgz", { "dependencies": { "follow-redirects": "^1.15.6", "form-data": "^4.0.4", "proxy-from-env": "^1.1.0" } }, ""],
+
+    "balanced-match": ["balanced-match@1.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/balanced-match/-/balanced-match-1.0.2.tgz", {}, ""],
+
+    "brace-expansion": ["brace-expansion@1.1.12", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/brace-expansion/-/brace-expansion-1.1.12.tgz", { "dependencies": { "balanced-match": "^1.0.0", "concat-map": "0.0.1" } }, ""],
+
+    "call-bind-apply-helpers": ["call-bind-apply-helpers@1.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz", { "dependencies": { "es-errors": "^1.3.0", "function-bind": "^1.1.2" } }, ""],
+
+    "callsites": ["callsites@3.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/callsites/-/callsites-3.1.0.tgz", {}, ""],
+
+    "caniuse-lite": ["caniuse-lite@1.0.30001760", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/caniuse-lite/-/caniuse-lite-1.0.30001760.tgz", {}, ""],
+
+    "chalk": ["chalk@4.1.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/chalk/-/chalk-4.1.2.tgz", { "dependencies": { "ansi-styles": "^4.1.0", "supports-color": "^7.1.0" } }, ""],
+
+    "client-only": ["client-only@0.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/client-only/-/client-only-0.0.1.tgz", {}, ""],
+
+    "code-block-writer": ["code-block-writer@13.0.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/code-block-writer/-/code-block-writer-13.0.3.tgz", {}, ""],
+
+    "color-convert": ["color-convert@2.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/color-convert/-/color-convert-2.0.1.tgz", { "dependencies": { "color-name": "~1.1.4" } }, ""],
+
+    "color-name": ["color-name@1.1.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/color-name/-/color-name-1.1.4.tgz", {}, ""],
+
+    "combined-stream": ["combined-stream@1.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/combined-stream/-/combined-stream-1.0.8.tgz", { "dependencies": { "delayed-stream": "~1.0.0" } }, ""],
+
+    "concat-map": ["concat-map@0.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/concat-map/-/concat-map-0.0.1.tgz", {}, ""],
+
+    "cookie": ["cookie@0.7.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/cookie/-/cookie-0.7.2.tgz", {}, ""],
+
+    "cross-spawn": ["cross-spawn@7.0.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/cross-spawn/-/cross-spawn-7.0.6.tgz", { "dependencies": { "path-key": "^3.1.0", "shebang-command": "^2.0.0", "which": "^2.0.1" } }, ""],
+
+    "csstype": ["csstype@3.2.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/csstype/-/csstype-3.2.3.tgz", {}, ""],
+
+    "debug": ["debug@4.4.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/debug/-/debug-4.4.3.tgz", { "dependencies": { "ms": "^2.1.3" } }, ""],
+
+    "decimal.js": ["decimal.js@10.6.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/decimal.js/-/decimal.js-10.6.0.tgz", {}, ""],
+
+    "deep-is": ["deep-is@0.1.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/deep-is/-/deep-is-0.1.4.tgz", {}, ""],
+
+    "delayed-stream": ["delayed-stream@1.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/delayed-stream/-/delayed-stream-1.0.0.tgz", {}, ""],
+
+    "detect-libc": ["detect-libc@2.1.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/detect-libc/-/detect-libc-2.1.2.tgz", {}, ""],
+
+    "dunder-proto": ["dunder-proto@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/dunder-proto/-/dunder-proto-1.0.1.tgz", { "dependencies": { "call-bind-apply-helpers": "^1.0.1", "es-errors": "^1.3.0", "gopd": "^1.2.0" } }, ""],
+
+    "es-define-property": ["es-define-property@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/es-define-property/-/es-define-property-1.0.1.tgz", {}, ""],
+
+    "es-errors": ["es-errors@1.3.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/es-errors/-/es-errors-1.3.0.tgz", {}, ""],
+
+    "es-object-atoms": ["es-object-atoms@1.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/es-object-atoms/-/es-object-atoms-1.1.1.tgz", { "dependencies": { "es-errors": "^1.3.0" } }, ""],
+
+    "es-set-tostringtag": ["es-set-tostringtag@2.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz", { "dependencies": { "es-errors": "^1.3.0", "get-intrinsic": "^1.2.6", "has-tostringtag": "^1.0.2", "hasown": "^2.0.2" } }, ""],
+
+    "escape-string-regexp": ["escape-string-regexp@4.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz", {}, ""],
+
+    "eslint": ["eslint@9.39.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/eslint/-/eslint-9.39.1.tgz", { "dependencies": { "@eslint-community/eslint-utils": "^4.8.0", "@eslint-community/regexpp": "^4.12.1", "@eslint/config-array": "^0.21.1", "@eslint/config-helpers": "^0.4.2", "@eslint/core": "^0.17.0", "@eslint/eslintrc": "^3.3.1", "@eslint/js": "9.39.1", "@eslint/plugin-kit": "^0.4.1", "@humanfs/node": "^0.16.6", "@humanwhocodes/module-importer": "^1.0.1", "@humanwhocodes/retry": "^0.4.2", "@types/estree": "^1.0.6", "ajv": "^6.12.4", "chalk": "^4.0.0", "cross-spawn": "^7.0.6", "debug": "^4.3.2", "escape-string-regexp": "^4.0.0", "eslint-scope": "^8.4.0", "eslint-visitor-keys": "^4.2.1", "espree": "^10.4.0", "esquery": "^1.5.0", "esutils": "^2.0.2", "fast-deep-equal": "^3.1.3", "file-entry-cache": "^8.0.0", "find-up": "^5.0.0", "glob-parent": "^6.0.2", "ignore": "^5.2.0", "imurmurhash": "^0.1.4", "is-glob": "^4.0.0", "json-stable-stringify-without-jsonify": "^1.0.1", "lodash.merge": "^4.6.2", "minimatch": "^3.1.2", "natural-compare": "^1.4.0", "optionator": "^0.9.3" }, "peerDependencies": { "jiti": "*" }, "optionalPeers": ["jiti"], "bin": { "eslint": "./bin/eslint.js" } }, ""],
+
+    "eslint-config-prettier": ["eslint-config-prettier@10.1.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/eslint-config-prettier/-/eslint-config-prettier-10.1.8.tgz", { "peerDependencies": { "eslint": ">=7.0.0" }, "bin": { "eslint-config-prettier": "bin/cli.js" } }, ""],
+
+    "eslint-scope": ["eslint-scope@8.4.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/eslint-scope/-/eslint-scope-8.4.0.tgz", { "dependencies": { "esrecurse": "^4.3.0", "estraverse": "^5.2.0" } }, ""],
+
+    "eslint-visitor-keys": ["eslint-visitor-keys@4.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz", {}, ""],
+
+    "espree": ["espree@10.4.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/espree/-/espree-10.4.0.tgz", { "dependencies": { "acorn": "^8.15.0", "acorn-jsx": "^5.3.2", "eslint-visitor-keys": "^4.2.1" } }, ""],
+
+    "esquery": ["esquery@1.6.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/esquery/-/esquery-1.6.0.tgz", { "dependencies": { "estraverse": "^5.1.0" } }, ""],
+
+    "esrecurse": ["esrecurse@4.3.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/esrecurse/-/esrecurse-4.3.0.tgz", { "dependencies": { "estraverse": "^5.2.0" } }, ""],
+
+    "estraverse": ["estraverse@5.3.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/estraverse/-/estraverse-5.3.0.tgz", {}, ""],
+
+    "esutils": ["esutils@2.0.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/esutils/-/esutils-2.0.3.tgz", {}, ""],
+
+    "fast-deep-equal": ["fast-deep-equal@3.1.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz", {}, ""],
+
+    "fast-json-stable-stringify": ["fast-json-stable-stringify@2.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz", {}, ""],
+
+    "fast-levenshtein": ["fast-levenshtein@2.0.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz", {}, ""],
+
+    "fdir": ["fdir@6.5.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/fdir/-/fdir-6.5.0.tgz", { "peerDependencies": { "picomatch": "^3 || ^4" }, "optionalPeers": ["picomatch"] }, ""],
+
+    "file-entry-cache": ["file-entry-cache@8.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/file-entry-cache/-/file-entry-cache-8.0.0.tgz", { "dependencies": { "flat-cache": "^4.0.0" } }, ""],
+
+    "find-up": ["find-up@5.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/find-up/-/find-up-5.0.0.tgz", { "dependencies": { "locate-path": "^6.0.0", "path-exists": "^4.0.0" } }, ""],
+
+    "flat-cache": ["flat-cache@4.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/flat-cache/-/flat-cache-4.0.1.tgz", { "dependencies": { "flatted": "^3.2.9", "keyv": "^4.5.4" } }, ""],
+
+    "flatted": ["flatted@3.3.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/flatted/-/flatted-3.3.3.tgz", {}, ""],
+
+    "follow-redirects": ["follow-redirects@1.15.11", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/follow-redirects/-/follow-redirects-1.15.11.tgz", {}, ""],
+
+    "form-data": ["form-data@4.0.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/form-data/-/form-data-4.0.5.tgz", { "dependencies": { "asynckit": "^0.4.0", "combined-stream": "^1.0.8", "es-set-tostringtag": "^2.1.0", "hasown": "^2.0.2", "mime-types": "^2.1.12" } }, ""],
+
+    "function-bind": ["function-bind@1.1.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/function-bind/-/function-bind-1.1.2.tgz", {}, ""],
+
+    "get-intrinsic": ["get-intrinsic@1.3.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/get-intrinsic/-/get-intrinsic-1.3.0.tgz", { "dependencies": { "call-bind-apply-helpers": "^1.0.2", "es-define-property": "^1.0.1", "es-errors": "^1.3.0", "es-object-atoms": "^1.1.1", "function-bind": "^1.1.2", "get-proto": "^1.0.1", "gopd": "^1.2.0", "has-symbols": "^1.1.0", "hasown": "^2.0.2", "math-intrinsics": "^1.1.0" } }, ""],
+
+    "get-proto": ["get-proto@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/get-proto/-/get-proto-1.0.1.tgz", { "dependencies": { "dunder-proto": "^1.0.1", "es-object-atoms": "^1.0.0" } }, ""],
+
+    "glob": ["glob@13.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/glob/-/glob-13.0.0.tgz", { "dependencies": { "minimatch": "^10.1.1", "minipass": "^7.1.2", "path-scurry": "^2.0.0" } }, ""],
+
+    "glob-parent": ["glob-parent@6.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/glob-parent/-/glob-parent-6.0.2.tgz", { "dependencies": { "is-glob": "^4.0.3" } }, ""],
+
+    "globals": ["globals@14.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/globals/-/globals-14.0.0.tgz", {}, ""],
+
+    "gopd": ["gopd@1.2.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/gopd/-/gopd-1.2.0.tgz", {}, ""],
+
+    "graphql": ["graphql@16.12.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/graphql/-/graphql-16.12.0.tgz", {}, ""],
+
+    "graphql-tag": ["graphql-tag@2.12.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/graphql-tag/-/graphql-tag-2.12.6.tgz", { "dependencies": { "tslib": "^2.1.0" }, "peerDependencies": { "graphql": "^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0" } }, ""],
+
+    "has-flag": ["has-flag@4.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/has-flag/-/has-flag-4.0.0.tgz", {}, ""],
+
+    "has-symbols": ["has-symbols@1.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/has-symbols/-/has-symbols-1.1.0.tgz", {}, ""],
+
+    "has-tostringtag": ["has-tostringtag@1.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/has-tostringtag/-/has-tostringtag-1.0.2.tgz", { "dependencies": { "has-symbols": "^1.0.3" } }, ""],
+
+    "hasown": ["hasown@2.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/hasown/-/hasown-2.0.2.tgz", { "dependencies": { "function-bind": "^1.1.2" } }, ""],
+
+    "ignore": ["ignore@5.3.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/ignore/-/ignore-5.3.2.tgz", {}, ""],
+
+    "import-fresh": ["import-fresh@3.3.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/import-fresh/-/import-fresh-3.3.1.tgz", { "dependencies": { "parent-module": "^1.0.0", "resolve-from": "^4.0.0" } }, ""],
+
+    "imurmurhash": ["imurmurhash@0.1.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/imurmurhash/-/imurmurhash-0.1.4.tgz", {}, ""],
+
+    "intl-messageformat": ["intl-messageformat@10.7.18", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/intl-messageformat/-/intl-messageformat-10.7.18.tgz", { "dependencies": { "@formatjs/ecma402-abstract": "2.3.6", "@formatjs/fast-memoize": "2.2.7", "@formatjs/icu-messageformat-parser": "2.11.4", "tslib": "^2.8.0" } }, ""],
+
+    "is-extglob": ["is-extglob@2.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/is-extglob/-/is-extglob-2.1.1.tgz", {}, ""],
+
+    "is-glob": ["is-glob@4.0.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/is-glob/-/is-glob-4.0.3.tgz", { "dependencies": { "is-extglob": "^2.1.1" } }, ""],
+
+    "isexe": ["isexe@2.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/isexe/-/isexe-2.0.0.tgz", {}, ""],
+
+    "jose": ["jose@4.15.9", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/jose/-/jose-4.15.9.tgz", {}, ""],
+
+    "js-yaml": ["js-yaml@4.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/js-yaml/-/js-yaml-4.1.1.tgz", { "dependencies": { "argparse": "^2.0.1" }, "bin": { "js-yaml": "bin/js-yaml.js" } }, ""],
+
+    "json-buffer": ["json-buffer@3.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/json-buffer/-/json-buffer-3.0.1.tgz", {}, ""],
+
+    "json-schema-traverse": ["json-schema-traverse@0.4.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz", {}, ""],
+
+    "json-stable-stringify-without-jsonify": ["json-stable-stringify-without-jsonify@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz", {}, ""],
+
+    "keyv": ["keyv@4.5.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/keyv/-/keyv-4.5.4.tgz", { "dependencies": { "json-buffer": "3.0.1" } }, ""],
+
+    "levn": ["levn@0.4.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/levn/-/levn-0.4.1.tgz", { "dependencies": { "prelude-ls": "^1.2.1", "type-check": "~0.4.0" } }, ""],
+
+    "locate-path": ["locate-path@6.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/locate-path/-/locate-path-6.0.0.tgz", { "dependencies": { "p-locate": "^5.0.0" } }, ""],
+
+    "lodash.merge": ["lodash.merge@4.6.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/lodash.merge/-/lodash.merge-4.6.2.tgz", {}, ""],
+
+    "lru-cache": ["lru-cache@11.2.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/lru-cache/-/lru-cache-11.2.4.tgz", {}, ""],
+
+    "math-intrinsics": ["math-intrinsics@1.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/math-intrinsics/-/math-intrinsics-1.1.0.tgz", {}, ""],
+
+    "mime-db": ["mime-db@1.52.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/mime-db/-/mime-db-1.52.0.tgz", {}, ""],
+
+    "mime-types": ["mime-types@2.1.35", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/mime-types/-/mime-types-2.1.35.tgz", { "dependencies": { "mime-db": "1.52.0" } }, ""],
+
+    "minimatch": ["minimatch@3.1.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/minimatch/-/minimatch-3.1.2.tgz", { "dependencies": { "brace-expansion": "^1.1.7" } }, ""],
+
+    "minipass": ["minipass@7.1.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/minipass/-/minipass-7.1.2.tgz", {}, ""],
+
+    "moment": ["moment@2.30.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/moment/-/moment-2.30.1.tgz", {}, ""],
+
+    "ms": ["ms@2.1.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/ms/-/ms-2.1.3.tgz", {}, ""],
+
+    "nanoid": ["nanoid@3.3.11", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/nanoid/-/nanoid-3.3.11.tgz", { "bin": { "nanoid": "./bin/nanoid.cjs" } }, ""],
+
+    "natural-compare": ["natural-compare@1.4.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/natural-compare/-/natural-compare-1.4.0.tgz", {}, ""],
+
+    "negotiator": ["negotiator@1.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/negotiator/-/negotiator-1.0.0.tgz", {}, ""],
+
+    "next": ["next@16.0.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/next/-/next-16.0.8.tgz", { "dependencies": { "@next/env": "16.0.8", "@swc/helpers": "0.5.15", "caniuse-lite": "^1.0.30001579", "postcss": "8.4.31", "styled-jsx": "5.1.6" }, "optionalDependencies": { "@next/swc-darwin-arm64": "16.0.8", "@next/swc-darwin-x64": "16.0.8", "@next/swc-linux-arm64-gnu": "16.0.8", "@next/swc-linux-arm64-musl": "16.0.8", "@next/swc-linux-x64-gnu": "16.0.8", "@next/swc-linux-x64-musl": "16.0.8", "@next/swc-win32-arm64-msvc": "16.0.8", "@next/swc-win32-x64-msvc": "16.0.8", "sharp": "^0.34.4" }, "peerDependencies": { "@opentelemetry/api": "^1.1.0", "@playwright/test": "^1.51.1", "babel-plugin-react-compiler": "*", "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0", "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0", "sass": "^1.3.0" }, "optionalPeers": ["@opentelemetry/api", "@playwright/test", "babel-plugin-react-compiler", "sass"], "bin": { "next": "./dist/bin/next" } }, ""],
+
+    "next-auth": ["next-auth@4.24.13", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/next-auth/-/next-auth-4.24.13.tgz", { "dependencies": { "@babel/runtime": "^7.20.13", "@panva/hkdf": "^1.0.2", "cookie": "^0.7.0", "jose": "^4.15.5", "oauth": "^0.9.15", "openid-client": "^5.4.0", "preact": "^10.6.3", "preact-render-to-string": "^5.1.19", "uuid": "^8.3.2" }, "peerDependencies": { "@auth/core": "0.34.3", "next": "^12.2.5 || ^13 || ^14 || ^15 || ^16", "nodemailer": "^7.0.7", "react": "^17.0.2 || ^18 || ^19", "react-dom": "^17.0.2 || ^18 || ^19" }, "optionalPeers": ["@auth/core", "nodemailer"] }, ""],
+
+    "next-intl": ["next-intl@4.5.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/next-intl/-/next-intl-4.5.8.tgz", { "dependencies": { "@formatjs/intl-localematcher": "^0.5.4", "@swc/core": "^1.15.2", "negotiator": "^1.0.0", "next-intl-swc-plugin-extractor": "^4.5.8", "po-parser": "^1.0.2", "use-intl": "^4.5.8" }, "peerDependencies": { "next": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0", "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || >=19.0.0-rc <19.0.0 || ^19.0.0", "typescript": "^5.0.0" }, "optionalPeers": ["typescript"] }, ""],
+
+    "next-intl-swc-plugin-extractor": ["next-intl-swc-plugin-extractor@4.5.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/next-intl-swc-plugin-extractor/-/next-intl-swc-plugin-extractor-4.5.8.tgz", {}, ""],
+
+    "next-safe-action": ["next-safe-action@8.0.11", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/next-safe-action/-/next-safe-action-8.0.11.tgz", { "peerDependencies": { "next": ">= 14.0.0", "react": ">= 18.2.0", "react-dom": ">= 18.2.0" } }, ""],
+
+    "oauth": ["oauth@0.9.15", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/oauth/-/oauth-0.9.15.tgz", {}, ""],
+
+    "object-hash": ["object-hash@2.2.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/object-hash/-/object-hash-2.2.0.tgz", {}, ""],
+
+    "oidc-token-hash": ["oidc-token-hash@5.2.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/oidc-token-hash/-/oidc-token-hash-5.2.0.tgz", {}, ""],
+
+    "openid-client": ["openid-client@5.7.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/openid-client/-/openid-client-5.7.1.tgz", { "dependencies": { "jose": "^4.15.9", "lru-cache": "^6.0.0", "object-hash": "^2.2.0", "oidc-token-hash": "^5.0.3" } }, ""],
+
+    "optimism": ["optimism@0.18.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/optimism/-/optimism-0.18.1.tgz", { "dependencies": { "@wry/caches": "^1.0.0", "@wry/context": "^0.7.0", "@wry/trie": "^0.5.0", "tslib": "^2.3.0" } }, ""],
+
+    "optionator": ["optionator@0.9.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/optionator/-/optionator-0.9.4.tgz", { "dependencies": { "deep-is": "^0.1.3", "fast-levenshtein": "^2.0.6", "levn": "^0.4.1", "prelude-ls": "^1.2.1", "type-check": "^0.4.0", "word-wrap": "^1.2.5" } }, ""],
+
+    "p-limit": ["p-limit@3.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/p-limit/-/p-limit-3.1.0.tgz", { "dependencies": { "yocto-queue": "^0.1.0" } }, ""],
+
+    "p-locate": ["p-locate@5.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/p-locate/-/p-locate-5.0.0.tgz", { "dependencies": { "p-limit": "^3.0.2" } }, ""],
+
+    "parent-module": ["parent-module@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/parent-module/-/parent-module-1.0.1.tgz", { "dependencies": { "callsites": "^3.0.0" } }, ""],
+
+    "path-browserify": ["path-browserify@1.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/path-browserify/-/path-browserify-1.0.1.tgz", {}, ""],
+
+    "path-exists": ["path-exists@4.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/path-exists/-/path-exists-4.0.0.tgz", {}, ""],
+
+    "path-key": ["path-key@3.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/path-key/-/path-key-3.1.1.tgz", {}, ""],
+
+    "path-scurry": ["path-scurry@2.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/path-scurry/-/path-scurry-2.0.1.tgz", { "dependencies": { "lru-cache": "^11.0.0", "minipass": "^7.1.2" } }, ""],
+
+    "picocolors": ["picocolors@1.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/picocolors/-/picocolors-1.1.1.tgz", {}, ""],
+
+    "picomatch": ["picomatch@4.0.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/picomatch/-/picomatch-4.0.3.tgz", {}, ""],
+
+    "po-parser": ["po-parser@1.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/po-parser/-/po-parser-1.0.2.tgz", {}, ""],
+
+    "postcss": ["postcss@8.4.31", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/postcss/-/postcss-8.4.31.tgz", { "dependencies": { "nanoid": "^3.3.6", "picocolors": "^1.0.0", "source-map-js": "^1.0.2" } }, ""],
+
+    "preact": ["preact@10.28.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/preact/-/preact-10.28.0.tgz", {}, ""],
+
+    "preact-render-to-string": ["preact-render-to-string@5.2.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/preact-render-to-string/-/preact-render-to-string-5.2.6.tgz", { "dependencies": { "pretty-format": "^3.8.0" }, "peerDependencies": { "preact": ">=10" } }, ""],
+
+    "prelude-ls": ["prelude-ls@1.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/prelude-ls/-/prelude-ls-1.2.1.tgz", {}, ""],
+
+    "prettier": ["prettier@3.7.4", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/prettier/-/prettier-3.7.4.tgz", { "bin": { "prettier": "./bin/prettier.cjs" } }, ""],
+
+    "pretty-format": ["pretty-format@3.8.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/pretty-format/-/pretty-format-3.8.0.tgz", {}, ""],
+
+    "property-expr": ["property-expr@2.0.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/property-expr/-/property-expr-2.0.6.tgz", {}, ""],
+
+    "proxy-from-env": ["proxy-from-env@1.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/proxy-from-env/-/proxy-from-env-1.1.0.tgz", {}, ""],
+
+    "punycode": ["punycode@2.3.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/punycode/-/punycode-2.3.1.tgz", {}, ""],
+
+    "react": ["react@19.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/react/-/react-19.2.1.tgz", {}, ""],
+
+    "react-dom": ["react-dom@19.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/react-dom/-/react-dom-19.2.1.tgz", { "dependencies": { "scheduler": "^0.27.0" }, "peerDependencies": { "react": "^19.2.1" } }, ""],
+
+    "resolve-from": ["resolve-from@4.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/resolve-from/-/resolve-from-4.0.0.tgz", {}, ""],
+
+    "rxjs": ["rxjs@7.8.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/rxjs/-/rxjs-7.8.2.tgz", { "dependencies": { "tslib": "^2.1.0" } }, ""],
+
+    "scheduler": ["scheduler@0.27.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/scheduler/-/scheduler-0.27.0.tgz", {}, ""],
+
+    "semver": ["semver@7.7.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/semver/-/semver-7.7.3.tgz", { "bin": { "semver": "bin/semver.js" } }, ""],
+
+    "sharp": ["sharp@0.34.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/sharp/-/sharp-0.34.5.tgz", { "dependencies": { "@img/colour": "^1.0.0", "detect-libc": "^2.1.2", "semver": "^7.7.3" }, "optionalDependencies": { "@img/sharp-darwin-arm64": "0.34.5", "@img/sharp-darwin-x64": "0.34.5", "@img/sharp-libvips-darwin-arm64": "1.2.4", "@img/sharp-libvips-darwin-x64": "1.2.4", "@img/sharp-libvips-linux-arm": "1.2.4", "@img/sharp-libvips-linux-arm64": "1.2.4", "@img/sharp-libvips-linux-ppc64": "1.2.4", "@img/sharp-libvips-linux-riscv64": "1.2.4", "@img/sharp-libvips-linux-s390x": "1.2.4", "@img/sharp-libvips-linux-x64": "1.2.4", "@img/sharp-libvips-linuxmusl-arm64": "1.2.4", "@img/sharp-libvips-linuxmusl-x64": "1.2.4", "@img/sharp-linux-arm": "0.34.5", "@img/sharp-linux-arm64": "0.34.5", "@img/sharp-linux-ppc64": "0.34.5", "@img/sharp-linux-riscv64": "0.34.5", "@img/sharp-linux-s390x": "0.34.5", "@img/sharp-linux-x64": "0.34.5", "@img/sharp-linuxmusl-arm64": "0.34.5", "@img/sharp-linuxmusl-x64": "0.34.5", "@img/sharp-wasm32": "0.34.5", "@img/sharp-win32-arm64": "0.34.5", "@img/sharp-win32-ia32": "0.34.5", "@img/sharp-win32-x64": "0.34.5" } }, ""],
+
+    "shebang-command": ["shebang-command@2.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/shebang-command/-/shebang-command-2.0.0.tgz", { "dependencies": { "shebang-regex": "^3.0.0" } }, ""],
+
+    "shebang-regex": ["shebang-regex@3.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/shebang-regex/-/shebang-regex-3.0.0.tgz", {}, ""],
+
+    "source-map-js": ["source-map-js@1.2.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/source-map-js/-/source-map-js-1.2.1.tgz", {}, ""],
+
+    "strip-json-comments": ["strip-json-comments@3.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/strip-json-comments/-/strip-json-comments-3.1.1.tgz", {}, ""],
+
+    "styled-jsx": ["styled-jsx@5.1.6", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/styled-jsx/-/styled-jsx-5.1.6.tgz", { "dependencies": { "client-only": "0.0.1" }, "peerDependencies": { "react": ">= 16.8.0 || 17.x.x || ^18.0.0-0 || ^19.0.0-0" } }, ""],
+
+    "supports-color": ["supports-color@7.2.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/supports-color/-/supports-color-7.2.0.tgz", { "dependencies": { "has-flag": "^4.0.0" } }, ""],
+
+    "tiny-case": ["tiny-case@1.0.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/tiny-case/-/tiny-case-1.0.3.tgz", {}, ""],
+
+    "tinyglobby": ["tinyglobby@0.2.15", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/tinyglobby/-/tinyglobby-0.2.15.tgz", { "dependencies": { "fdir": "^6.5.0", "picomatch": "^4.0.3" } }, ""],
+
+    "toposort": ["toposort@2.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/toposort/-/toposort-2.0.2.tgz", {}, ""],
+
+    "ts-morph": ["ts-morph@27.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/ts-morph/-/ts-morph-27.0.2.tgz", { "dependencies": { "@ts-morph/common": "~0.28.1", "code-block-writer": "^13.0.3" } }, ""],
+
+    "tslib": ["tslib@2.8.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/tslib/-/tslib-2.8.1.tgz", {}, ""],
+
+    "type-check": ["type-check@0.4.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/type-check/-/type-check-0.4.0.tgz", { "dependencies": { "prelude-ls": "^1.2.1" } }, ""],
+
+    "type-fest": ["type-fest@2.19.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/type-fest/-/type-fest-2.19.0.tgz", {}, ""],
+
+    "typescript": ["typescript@5.9.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/typescript/-/typescript-5.9.3.tgz", { "bin": { "tsc": "./bin/tsc", "tsserver": "./bin/tsserver" } }, ""],
+
+    "undici-types": ["undici-types@7.16.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/undici-types/-/undici-types-7.16.0.tgz", {}, ""],
+
+    "uri-js": ["uri-js@4.4.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/uri-js/-/uri-js-4.4.1.tgz", { "dependencies": { "punycode": "^2.1.0" } }, ""],
+
+    "use-intl": ["use-intl@4.5.8", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/use-intl/-/use-intl-4.5.8.tgz", { "dependencies": { "@formatjs/fast-memoize": "^2.2.0", "@schummar/icu-type-parser": "1.21.5", "intl-messageformat": "^10.5.14" }, "peerDependencies": { "react": "^17.0.0 || ^18.0.0 || >=19.0.0-rc <19.0.0 || ^19.0.0" } }, ""],
+
+    "uuid": ["uuid@8.3.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/uuid/-/uuid-8.3.2.tgz", { "bin": { "uuid": "./dist/bin/uuid" } }, ""],
+
+    "which": ["which@2.0.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/which/-/which-2.0.2.tgz", { "dependencies": { "isexe": "^2.0.0" }, "bin": { "node-which": "./bin/node-which" } }, ""],
+
+    "word-wrap": ["word-wrap@1.2.5", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/word-wrap/-/word-wrap-1.2.5.tgz", {}, ""],
+
+    "yallist": ["yallist@4.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/yallist/-/yallist-4.0.0.tgz", {}, ""],
+
+    "yocto-queue": ["yocto-queue@0.1.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/yocto-queue/-/yocto-queue-0.1.0.tgz", {}, ""],
+
+    "yup": ["yup@1.7.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/yup/-/yup-1.7.1.tgz", { "dependencies": { "property-expr": "^2.0.5", "tiny-case": "^1.0.3", "toposort": "^2.0.2", "type-fest": "^2.19.0" } }, ""],
+
+    "zod": ["zod@4.1.13", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/zod/-/zod-4.1.13.tgz", {}, ""],
+
+    "zod-form-data": ["zod-form-data@3.0.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/zod-form-data/-/zod-form-data-3.0.1.tgz", { "dependencies": { "@rvf/set-get": "^7.0.0" }, "peerDependencies": { "zod": ">= 3.25.0" } }, ""],
+
+    "@eslint-community/eslint-utils/eslint-visitor-keys": ["eslint-visitor-keys@3.4.3", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz", {}, ""],
+
+    "@formatjs/ecma402-abstract/@formatjs/intl-localematcher": ["@formatjs/intl-localematcher@0.6.2", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/@formatjs/intl-localematcher/-/intl-localematcher-0.6.2.tgz", { "dependencies": { "tslib": "^2.8.0" } }, ""],
+
+    "@ts-morph/common/minimatch": ["minimatch@10.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/minimatch/-/minimatch-10.1.1.tgz", { "dependencies": { "@isaacs/brace-expansion": "^5.0.0" } }, ""],
+
+    "glob/minimatch": ["minimatch@10.1.1", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/minimatch/-/minimatch-10.1.1.tgz", { "dependencies": { "@isaacs/brace-expansion": "^5.0.0" } }, ""],
+
+    "openid-client/lru-cache": ["lru-cache@6.0.0", "https://pkgs.dev.azure.com/TOTPlatform/_packaging/tot-web-v16/npm/registry/lru-cache/-/lru-cache-6.0.0.tgz", { "dependencies": { "yallist": "^4.0.0" } }, ""],
+  }
+}

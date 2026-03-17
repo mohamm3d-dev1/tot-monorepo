@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@theme {
+  /* Primary Colors */
+  --color-primary: #211452;
+  --color-secondary: #c89f70;
+  --color-white: #ffffff;
+  --color-gray: #7c7c7c;
+  /* Status Colors */
+  --color-warning: #fff5e6;
+  --color-warning-light: #ffe6e6;
+  --color-danger: #ad0505;
+  --color-danger-light: #ffe6e6;
+  --color-black: #05001a;
+  --color-success: #208800;
+  --color-success-light: #e6ffec;
+  --color-yellow: #ffaf53;
+  --color-danger-200: #ad0505;
+  --color-light: #f7f5ff;
+  /* Toast Colors */
+  --color-toast-success-border: var(--color-success);
+  --color-toast-success-text: var(--color-success);
+  --color-toast-success-bg: var(--color-success-light);
+  --color-toast-error-border: var(--color-danger);
+  --color-toast-error-text: var(--color-danger);
+  --color-toast-error-bg: var(--color-danger-light);
+  --color-toast-white: var(--color-white);
+  /* Carousel Colors */
+  --color-pagination-bullet-active-color: var(--color-primary);
+  --color-pagination-bullet-color: var(--color-gray-500);
+  --color-navigation-color: transparent;
+  --color-navigation-border: transparent;
+  --color-navigation-background: transparent;
+}

@@ -1,0 +1,1 @@
+export { CartManagerModule } from './CartManagerModule';

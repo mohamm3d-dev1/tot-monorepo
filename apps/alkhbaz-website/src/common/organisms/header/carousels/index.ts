@@ -1,0 +1,1 @@
+export { OffersCarousel } from './OffersCarousel';

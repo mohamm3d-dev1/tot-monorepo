@@ -1,0 +1,7 @@
+[install]
+cache = true
+frozen-lockfile = false   # set true in CI
+
+[install.scopes]
+# add any private registry scopes here
+# "@myorg" = { url = "https://npm.myorg.com", token = "$NPM_TOKEN" }

@@ -1,0 +1,16 @@
+export * as List from './list';
+export * from './about';
+export * as Product from './product';
+export * from './status';
+export * from './contact-us/ssr';
+export * as ContactUs from './contact-us';
+export * as Home from './home';
+export * as Cart from './cart';
+export * from './profile';
+export * as Checkout from './checkout';
+export * as Invoice from './invoice';
+export * as Branches from './our-branches';
+export * as Careers from './careers';
+export * as BookDesign from './book-design';
+export * as BookCatering from './book-catering';
+export * as ForgetPassword from './forget-password';

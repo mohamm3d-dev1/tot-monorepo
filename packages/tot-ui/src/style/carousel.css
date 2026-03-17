@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pagination-bullet-active-color: #154096;
+  --color-pagination-bullet-color: #909090;
+  --color-navigation-color: transparent;
+  --color-navigation-border: transparent;
+  --color-navigation-background: transparent;
+}

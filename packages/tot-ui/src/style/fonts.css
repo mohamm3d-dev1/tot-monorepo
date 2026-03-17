@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'cooper';
+  src: url('../fonts/CooperArabic.ttf');
+}
+@font-face {
+  font-family: 'coiny';
+  src: url('../fonts/Coiny.ttf');
+}
+@font-face {
+  font-family: 'agnadeen';
+  src: url('../fonts/DGAgnadeen.ttf');
+}
+.font-cooper {
+  font-family: 'cooper';
+}
+.font-agnadeen {
+  font-family: 'agnadeen';
+}
+.font-coiny {
+  font-family: 'coiny';
+}

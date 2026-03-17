@@ -1,0 +1,1 @@
+export { ChangePasswordModalWithHeader } from './ChangePasswordModalWidthHeader';

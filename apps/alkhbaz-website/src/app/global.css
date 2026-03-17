@@ -1,0 +1,80 @@
+@config "../../tailwind.config.ts";
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '../style/style.css';
+
+@source "./**/*.{js,ts,jsx,tsx,mdx}";
+@source "../components/**/*.{js,ts,jsx,tsx,mdx}";
+
+@custom-variant dark (&:is(.dark *));
+
+.scroll-bar-theme::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.scroll-bar-theme::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.scroll-bar-theme::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+  background: var(--color-primary);
+}
+
+.show-loader {
+  display: block;
+}
+.hide-loader {
+  display: none;
+}
+body:has(.show-loader) {
+  overflow: hidden;
+}
+
+@layer utilities {
+  .overlay-gradient-to-bottom {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  .overlay-gradient-to-top {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  .overlay-gradient-to-start {
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  .overlay-gradient-to-end {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  [dir='rtl'] .overlay-gradient-to-inline-start {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  [dir='rtl'] .overlay-gradient-to-inline-end {
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+}
+
+/* Reset */
+.rich-html-container {
+  * {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.rich-html-container {
+  ul {
+    @apply list-disc list-inside marker:text-primary;
+  }
+  .TOTEditorTheme__h1 {
+    @apply text-primary font-bold;
+  }
+}
+
+small {
+  color: var(--color-danger) !important;
+}

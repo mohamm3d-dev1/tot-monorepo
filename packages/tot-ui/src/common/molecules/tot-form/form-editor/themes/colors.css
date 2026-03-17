@@ -1,0 +1,100 @@
+:root {
+  --tot-editor-default: #fbfbfb;
+  --tot-editor-background: #ffffff;
+  --tot-editor-text: #292929;
+  --tot-editor-text-dark: #050505;
+  --tot-editor-border: #d6d6d7;
+  --tot-editor-table-header: #eee;
+  --tot-editor-code: #8a8a8a;
+  --tot-editor-highlight: #dfe8fa4d;
+  --tot-editor-text-highlight: #ffd40024;
+  --tot-editor-graph-200: #fbbc04;
+  --tot-editor-graph-300: #56a44c;
+
+  --tot-editor-graph-400: #ca0a64;
+  --tot-editor-focus: #063d8b;
+  --tot-editor-button: #eee;
+  --tot-editor-link: #2080c5;
+  --tot-editor-excalidraw: #fff;
+  --tot-editor-button-hover: #fbfbfb;
+  --tot-editor-button-active: #b12f30;
+  --tot-editor-warning-200: #b34a00;
+
+  --tot-editor-toolbar: #353536;
+  --tot-editor-dropdown-hover: #fbfbfb;
+  --tot-editor-gray-light: #f5f7f9;
+  --tot-editor-gray-medium: #999999;
+  --tot-editor-gray-dark: #353536;
+  --tot-editor-sticky-yellow: #ffff88;
+  --tot-editor-sticky-yellow-light: #ffffc6;
+  --tot-editor-sticky-pink: #f7cbe8;
+  --tot-editor-danger-light: #f1b2b3;
+  --tot-editor-danger-mid: #f1765e;
+  --tot-editor-toolbar-transparent: #35353680;
+  --tot-editor-border-light: #ffffff4d;
+  --tot-editor-white: #fff;
+  --tot-editor-sticky-pink-light: #e7bfe1;
+  --tot-editor-overlay-light: #eeeeeeb3;
+
+  --tot-editor-success-200: #3d7033;
+  --tot-editor-code-bg: #353536;
+  --tot-editor-code-bg-light: #ffffffe6;
+
+  --tot-editor-code-text: #ffffff;
+  --tot-editor-shadow-black-10: #0000001a;
+  --tot-editor-shadow-black-20: #00000033;
+  --tot-editor-shadow-black-30: #0000004d;
+  --tot-editor-shadow-black-40: #00000066;
+  --tot-editor-shadow-white-50: #ffffff80;
+  --tot-editor-excalidraw-overlay: #28282899;
+}
+
+/* Dark Mode */
+.dark {
+  --tot-editor-default: #242424;
+  --tot-editor-background: #292929;
+  --tot-editor-text: #ffffff;
+  --tot-editor-excalidraw: #000;
+  --tot-editor-text-dark: #fafafa;
+  --tot-editor-border: #3f3f3f;
+  --tot-editor-table-header: #1e1e1e;
+  --tot-editor-highlight: #333333;
+
+  --tot-editor-text-highlight: #fff59d40;
+  --tot-editor-link: #248eda;
+  --tot-editor-focus: #008cff;
+  --tot-editor-button: #353536;
+  --tot-editor-button-hover: #3a3a3a;
+  --tot-editor-button-active: #d21113;
+  --tot-editor-toolbar: #353536;
+  --tot-editor-overlay-light: #ffffff1a;
+  --tot-editor-dropdown-hover: #333333;
+  --tot-editor-gray-light: #242424;
+  --tot-editor-gray-medium: #8a8a8a;
+  --tot-editor-gray-dark: #151515;
+  --tot-editor-sticky-yellow: #ffff88;
+  --tot-editor-sticky-yellow-light: #ffffc6;
+  --tot-editor-graph-200: #fbc41d;
+  --tot-editor-graph-300: #62b258;
+  --tot-editor-graph-400: #f4157d;
+
+  --tot-editor-success-200: #05cc62;
+  --tot-editor-warning-200: #ff7700;
+  --tot-editor-sticky-pink: #f7cbe8;
+  --tot-editor-danger-light: #4c1a1a;
+  --tot-editor-danger-mid: #ff4444;
+  --tot-editor-toolbar-transparent: #15151580;
+  --tot-editor-border-light: #0000004d;
+  --tot-editor-white: #292929;
+  --tot-editor-code: #8a8a8a;
+  --tot-editor-sticky-pink-light: #e7bfe1;
+  --tot-editor-code-bg: #1e2230;
+  --tot-editor-code-bg-light: #000000e6;
+  --tot-editor-code-text: #bfbfbf;
+  --tot-editor-shadow-black-10: #0000001a;
+  --tot-editor-shadow-black-20: #00000033;
+  --tot-editor-shadow-black-30: #ffffff0c;
+  --tot-editor-shadow-black-40: #ffffff66;
+  --tot-editor-shadow-white-50: #ffffff1a;
+  --tot-editor-excalidraw-overlay: #14141499;
+}

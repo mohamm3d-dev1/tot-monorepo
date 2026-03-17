@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@config "../../tailwind.config.ts";
+@import './colors.css';
+@import './layout.css';
+@import './typography.css';
+@import './fonts.css';
+
+.container {
+  @apply mx-auto px-3;
+}
+
+.show-loader {
+  display: block;
+}
+.hide-loader {
+  display: none;
+}
+body:has(.show-loader) {
+  overflow: hidden;
+}

@@ -1,0 +1,29 @@
+.container {
+  padding-inline: 8px;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+    padding-inline: 30px;
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    max-width: 992px;
+    padding-inline: 30px;
+  }
+}
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px !important;
+    padding-inline: 0px;
+  }
+}
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1400px !important;
+    padding-inline: 30px;
+  }
+}

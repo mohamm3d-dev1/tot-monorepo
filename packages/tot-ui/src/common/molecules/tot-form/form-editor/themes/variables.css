@@ -1,0 +1,7 @@
+:root {
+  --tot-editor-icon-filter: invert(0); 
+}
+
+.dark {
+  --tot-editor-icon-filter: invert(1); 
+}

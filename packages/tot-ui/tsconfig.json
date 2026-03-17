@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@tot/core": ["../ecommerce-core-infra/dist/index.d.ts"],
+      "@tot/core/*": ["../ecommerce-core-infra/dist/*"]
+    },
+    "outDir": "./dist",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmitOnError": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "allowArbitraryExtensions": true,
+    "noEmit": false,
+    "forceConsistentCasingInFileNames": true,
+    "strictNullChecks": true,
+    "downlevelIteration": true,
+    "incremental": true,
+    "target": "ES2017",
+    "allowUnreachableCode": false,
+    "jsx": "react-jsx",
+    "skipDefaultLibCheck": true
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/index.js", "src/**/**.css"],
+  "exclude": ["node_modules", "dist"]
+}

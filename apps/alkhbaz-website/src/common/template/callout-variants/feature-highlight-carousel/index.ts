@@ -1,0 +1,1 @@
+export { FeatureHighlightsCarousel } from './FeatureHighlightsCarousel';

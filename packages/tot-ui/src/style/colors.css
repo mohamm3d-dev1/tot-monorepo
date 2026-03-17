@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import "./toast.css";
+@import "./carousel.css";
+@theme {
+  /* Primary Colors */
+  --color-button-primary: #154096;
+  --color-primary: #154096;
+  --color-light: #f0f8ff;
+  /* Grayscale Colors */
+  --color-gray-100: #fafafa;
+  --color-gray-200: #f8f8f8;
+  --color-gray-300: #f0f0f0;
+  --color-gray-400: #979797;
+  --color-gray-500: #6d6d6d;
+  --color-gray-600: #636466;
+  --color-gray-700: #535353;
+  --color-gray-800: #494949;
+
+  /* Status Colors */
+  --color-success: #c9ffd2;
+  --color-success-200: #007d1d;
+  --color-danger: #ffe8e8;
+  --color-danger-200: #d44d4d;
+  --color-warning: #fd7f23;
+  --color-info-100: #e9f1fd;
+  --color-info-200: #9fc4f9;
+
+  /* Natural Colors */
+  --color-white: #ffffff;
+  --color-black: #242424;
+}

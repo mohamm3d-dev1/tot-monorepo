@@ -1,0 +1,98 @@
+@import './colors.css';
+@import './layout.css';
+@import './fonts.css';
+
+.primary-scrollbar {
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: color-mix(in srgb, var(--color-primary) 80%, black);
+  }
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.show-loader {
+  display: block;
+}
+.hide-loader {
+  display: none;
+}
+body:has(.show-loader) {
+  overflow: hidden;
+}
+
+/********** Editor Style Start *************/
+.editor {
+  h1 {
+    color: var(--color-primary);
+    font-size: 40px;
+    font-weight: 600;
+  }
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--color-gray-400);
+  }
+  p {
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--color-primary);
+  }
+  ul,
+  li {
+    list-style: disc;
+    color: var(--color-gray-400);
+  }
+  ol,
+  li {
+    list-style: decimal;
+    color: var(--color-gray-400);
+  }
+  a {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+}
+
+@media (min-width: 768px) {
+  .product-full-review {
+    ol {
+      padding-inline-start: 30px;
+    }
+  }
+}
+@media (max-width: 767px) {
+  .editor {
+    h1 {
+      font-size: 20px;
+    }
+  }
+}
+/********** Editor Style End *************/

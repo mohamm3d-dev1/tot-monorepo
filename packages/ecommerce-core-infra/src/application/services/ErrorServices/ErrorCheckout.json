@@ -1,0 +1,6 @@
+{
+  "CHECK_CART_LOAD_ERR": {
+    "en": "An error occurred while loading your cart data. Please ensure that your internet connection is stable and try again.",
+    "ar": "عذرًا! حدث خطأ أثناء تحميل بيانات سلتك. يرجى التأكد من استقرار اتصال الإنترنت الخاص بك والمحاولة مرة أخرى."
+  }
+}

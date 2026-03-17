@@ -1,0 +1,16 @@
+.menu-link[data-active="true"] {
+  border: 1px solid var(--primary-300);
+  border-radius: 12px;
+  color: var(--primary-300);
+}
+.menu-link {
+  padding: 12px !important;
+}
+.sidebar-trigger {
+  position: absolute;
+  top: 0;
+  margin-inline-start: -0.9rem;
+  margin-top: 2.2rem;
+  z-index: 1000;
+  background-color: var(--white);
+}

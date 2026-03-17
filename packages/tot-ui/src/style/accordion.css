@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme{
+    --color-accordion-border: #e5e5e5;
+    --color-accordion-text: #6d6d6d;
+    --color-accordion-selected: #154096;
+    --color-accordion-selected-text: #ffffff;
+    --color-accordion-selected-border: #154096;
+    --color-accordion-selected-icon: #ffffff;
+    --color-accordion-selected-background: #ffffff;
+}

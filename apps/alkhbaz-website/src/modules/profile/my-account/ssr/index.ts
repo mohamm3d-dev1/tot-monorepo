@@ -1,0 +1,1 @@
+export { SsrMyAccount } from './SsrMyAccount';
